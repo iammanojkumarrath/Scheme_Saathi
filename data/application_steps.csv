@@ -1,0 +1,3 @@
+step_id,scheme_id,step_number,step_title,instructions,official_portal_url,action_type,requires_user_confirmation
+PMAYU2-STEP-1,IN-CENTRAL-HOUSING-PMAYU2,1,Review the appropriate PMAY-U 2.0 vertical,"Review current eligibility and vertical-specific instructions with the official portal or the responsible State/UT, ULB, implementing agency or participating lender.",https://pmaymis.gov.in/PMAYMIS2_2024/faq.html,review,false
+PMAYU2-STEP-2,IN-CENTRAL-HOUSING-PMAYU2,2,Submit through an official channel,"The official FAQ lists the Unified Web Portal, Common Service Centres, or the concerned ULB/Municipality as application channels. Confirm current local instructions before applying.",https://pmaymis.gov.in/PMAYMIS2_2024/PmayUrban.aspx,external_application,true

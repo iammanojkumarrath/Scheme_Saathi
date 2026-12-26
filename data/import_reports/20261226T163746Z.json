@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-26T16:37:46.378372+00:00",
+  "files": {
+    "information.csv": {
+      "records": "not counted",
+      "status": "not_imported",
+      "columns": [
+        "Category",
+        "Government_Level",
+        "Portal_Name",
+        "Official_URL",
+        "Main_Use",
+        "JanSathi_Use",
+        "Portal_Role",
+        "Notes",
+        "page_url",
+        "http_status",
+        "page_title",
+        "meta_description",
+        "headings",
+        "page_text",
+        "links",
+        "error",
+        "crawl_depth",
+        "scraped_at_utc"
+      ],
+      "errors": []
+    },
+    "portal_sources.csv": {
+      "records": 21,
+      "status": "valid",
+      "errors": []
+    },
+    "schemes.csv": {
+      "records": 4,
+      "status": "valid",
+      "errors": []
+    },
+    "eligibility_rules.csv": {
+      "records": 3,
+      "status": "valid",
+      "errors": []
+    },
+    "scheme_documents.csv": {
+      "records": 5,
+      "status": "valid",
+      "errors": []
+    },
+    "application_steps.csv": {
+      "records": 2,
+      "status": "valid",
+      "errors": []
+    },
+    "job_opportunities.csv": {
+      "records": 0,
+      "status": "valid",
+      "errors": []
+    },
+    "locations.csv": {
+      "records": 0,
+      "status": "valid",
+      "errors": []
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "information.csv: inspected but not a configured source dataset; excluded from import"
+  ],
+  "discovered_csv_files": [
+    "application_steps.csv",
+    "eligibility_rules.csv",
+    "information.csv",
+    "job_opportunities.csv",
+    "locations.csv",
+    "portal_sources.csv",
+    "scheme_documents.csv",
+    "schemes.csv"
+  ],
+  "dry_run": true
+}

@@ -1,0 +1,4 @@
+student
+farmer
+housing
+job

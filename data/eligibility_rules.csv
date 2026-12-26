@@ -1,0 +1,4 @@
+rule_id,scheme_id,field_name,operator,expected_value,unit,is_required,rule_description,source_url,effective_from,effective_to
+PMAYU2-RURAL-URBAN,IN-CENTRAL-HOUSING-PMAYU2,rural_or_urban,equals,urban,,true,PMAY-U 2.0 applies to eligible families living in urban areas.,https://pmaymis.gov.in/PMAYMIS2_2024/PmayFAQ.aspx,,
+PMAYU2-PUCCA-HOUSE,IN-CENTRAL-HOUSING-PMAYU2,category_details.has_pucca_house,boolean,false,,true,The FAQ states the applicant/family must not own a pucca house anywhere in India.,https://pmaymis.gov.in/PMAYMIS2_2024/PmayFAQ.aspx,,
+PMAYU2-PAST-HOUSING-SUPPORT,IN-CENTRAL-HOUSING-PMAYU2,category_details.received_housing_benefit_last_20_years,boolean,false,,true,"The FAQ says applicants who received any Central, State or Local Self Government housing-scheme benefit in the last 20 years are not eligible.",https://pmaymis.gov.in/PMAYMIS2_2024/PmayFAQ.aspx,,
