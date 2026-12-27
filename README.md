@@ -22,7 +22,7 @@ supabase link --project-ref <your-project-ref>
 supabase db push
 ```
 
-If using SQL Editor, execute files under `supabase/migrations/` in filename order. Configure `SUPABASE_URL`, `SUPABASE_ANON_KEY` (or publishable key), and server-side `SUPABASE_SERVICE_ROLE_KEY` for imports.
+If using SQL Editor, execute files under `supabase/migrations/` in filename order. Configure `SUPABASE_URL`, `SUPABASE_ANON_KEY` (or publishable key), and a server-only `SUPABASE_SERVICE_ROLE_KEY` or `SUPABASE_SECRET_KEY` for imports. Never put a secret key in the frontend.
 
 Import data (validation-only dry run):
 

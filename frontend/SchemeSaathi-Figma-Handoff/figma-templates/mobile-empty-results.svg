@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect width="390" height="844" fill="#F7F8F5"/>
+<g id="AppHeader">
+<rect x="0" y="0" width="390" height="72" rx="0" fill="#F7F8F5" stroke="none"/>
+<rect x="0" y="71" width="390" height="1" rx="0" fill="#DCE5DF" stroke="none"/>
+<rect x="22" y="18" width="34" height="34" rx="11" fill="#126B5A" stroke="none"/>
+<path d="M33 28V42 M39 24V42 M45 30V42" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="66" y="41" font-family="Arial,sans-serif" text-anchor="start" font-size="19" font-weight="700" fill="#172B32">SchemeSaathi</text>
+<text x="292" y="41" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#172B32">English</text>
+<path d="M352 34L357 39L362 34" stroke="#172B32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g id="Back / Back to matches">
+<path d="M34 92L26 100L34 108 M26 100H43" stroke="#126B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="54" y="105" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#126B5A">Back to matches</text>
+</g>
+<g id="Status / search">
+<rect x="24" y="157" width="66" height="66" rx="21" fill="#DDEFE5" stroke="none"/>
+<path d="M64 185A13 13 0 1 1 38 185A13 13 0 1 1 64 185 M61 195L75 209 M46 185H56" stroke="#126B5A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="81" y="150" width="12" height="12" rx="6" fill="#F3AD44" stroke="none"/>
+</g>
+<g id="Page heading">
+<text x="24" y="273" font-family="Arial,sans-serif" text-anchor="start" font-size="27" font-weight="700" fill="#172B32">No matches found</text>
+<text x="24" y="307" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">Try a broader search or remove a filter.</text>
+<text x="24" y="330" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">You can also change your answers.</text>
+</g>
+<g id="Notice / Your options are still open">
+<rect x="24" y="406" width="342" height="101" rx="14" fill="#E7F3EC" stroke="none"/>
+<rect x="40" y="422" width="20" height="20" rx="10" fill="#126B5A" stroke="none"/>
+<text x="50" y="437" font-family="Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">i</text>
+<text x="70" y="437" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#126B5A">Your options are still open</text>
+<text x="40" y="464" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="400" fill="#172B32">An empty list doesn’t mean you’re</text>
+<text x="40" y="485" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="400" fill="#172B32">ineligible for support.</text>
+</g>
+<g id="Primary / Change answers">
+<rect x="24" y="570" width="342" height="52" rx="12" fill="#126B5A" stroke="none"/>
+<text x="195.0" y="602" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Change answers</text>
+</g>
+<g id="Outline / Clear all filters">
+<rect x="24" y="636" width="342" height="52" rx="12" fill="#FFFFFF" stroke="#788D82"/>
+<text x="195.0" y="668" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#126B5A">Clear all filters</text>
+</g>
+<g id="Link / Back to home">
+<text x="195.0" y="752" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#126B5A">Back to home</text>
+</g>
+</svg>

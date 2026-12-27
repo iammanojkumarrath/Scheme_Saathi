@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect width="390" height="844" fill="#F7F8F5"/>
+<g id="AppHeader">
+<rect x="0" y="0" width="390" height="72" rx="0" fill="#F7F8F5" stroke="none"/>
+<rect x="0" y="71" width="390" height="1" rx="0" fill="#DCE5DF" stroke="none"/>
+<rect x="22" y="18" width="34" height="34" rx="11" fill="#126B5A" stroke="none"/>
+<path d="M33 28V42 M39 24V42 M45 30V42" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="66" y="41" font-family="Arial,sans-serif" text-anchor="start" font-size="19" font-weight="700" fill="#172B32">SchemeSaathi</text>
+<text x="292" y="41" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#172B32">English</text>
+<path d="M352 34L357 39L362 34" stroke="#172B32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g id="Back / Back to details">
+<path d="M34 92L26 100L34 108 M26 100H43" stroke="#126B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="54" y="105" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#126B5A">Back to details</text>
+</g>
+<g id="Status / source">
+<rect x="24" y="157" width="66" height="66" rx="21" fill="#DDEFE5" stroke="none"/>
+<path d="M44 171H62L72 181V208H44Z M62 171V181H72 M51 188H65 M51 195H61" stroke="#126B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="81" y="150" width="12" height="12" rx="6" fill="#F3AD44" stroke="none"/>
+</g>
+<g id="Page heading">
+<text x="24" y="273" font-family="Arial,sans-serif" text-anchor="start" font-size="27" font-weight="700" fill="#172B32">Official source</text>
+<text x="24" y="307" font-family="Arial,sans-serif" text-anchor="start" font-size="27" font-weight="700" fill="#172B32">unavailable</text>
+<text x="24" y="341" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">This example has no verified link.</text>
+<text x="24" y="364" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">We can’t confirm its requirements.</text>
+</g>
+<g id="Notice / Source not verified">
+<rect x="24" y="429" width="342" height="122" rx="14" fill="#FFF1D9" stroke="none"/>
+<rect x="40" y="445" width="20" height="20" rx="10" fill="#794D10" stroke="none"/>
+<text x="50" y="460" font-family="Arial,sans-serif" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">!</text>
+<text x="70" y="460" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#794D10">Source not verified</text>
+<text x="40" y="487" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="400" fill="#172B32">Last checked date unavailable.</text>
+<text x="40" y="508" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="400" fill="#172B32">Check with the department before</text>
+<text x="40" y="529" font-family="Arial,sans-serif" text-anchor="start" font-size="15" font-weight="400" fill="#172B32">using any information here.</text>
+</g>
+<g id="Eligibility note">
+<text x="24" y="606" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">The government department makes</text>
+<text x="24" y="629" font-family="Arial,sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#52655B">the final eligibility decision.</text>
+</g>
+<g id="Primary / Back to details">
+<rect x="24" y="686" width="342" height="52" rx="12" fill="#126B5A" stroke="none"/>
+<text x="195.0" y="718" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Back to details</text>
+</g>
+<g id="Link / See other matches">
+<text x="195.0" y="780" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#126B5A">See other matches</text>
+</g>
+</svg>

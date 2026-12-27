@@ -58,7 +58,8 @@ def search_scheme_records(keyword: str | None) -> list[dict[str, Any]]:
             terms = re.findall(r"[\w-]+", keyword.casefold())[:12]
             query = " OR ".join(terms) or keyword.strip()
             response = client.rpc("search_schemes", {"search_query": query}).execute()
-            return _normalize_schemes(response.data or [])
+            if response.data:
+                return _normalize_schemes(response.data)
     except Exception:
         pass
     return filter_records(scheme_records(), keyword=keyword)
@@ -91,7 +92,10 @@ def _reference_rows(table: str, filename: str) -> list[dict[str, Any]]:
         client = get_supabase()
         if client is not None:
             response = client.table(table).select("*").execute()
-            return response.data or []
+            # A configured but not-yet-imported Supabase table should not hide
+            # the bundled verified CSV dataset used for local development.
+            if response.data:
+                return response.data
     except Exception:
         # Local CSV remains available during outages and before first import.
         pass

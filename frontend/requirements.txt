@@ -1,0 +1,1 @@
+# SchemeSaathi's frontend uses React and TypeScript. It has no Python dependencies.
