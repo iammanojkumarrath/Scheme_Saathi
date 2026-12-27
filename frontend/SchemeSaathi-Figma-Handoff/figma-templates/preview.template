@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SchemeSaathi · Design walkthrough</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9efec;color:#172b32;font:16px Arial,sans-serif}main{margin:auto;max-width:1512px;padding:14px 20px}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding-bottom:14px}strong{font-size:20px}strong span{color:#126b5a}button,select{font:inherit;cursor:pointer;background:white;border:1px solid #879b91;color:#172b32;border-radius:9px;padding:9px 13px;min-height:44px}button[aria-pressed=true]{color:white;background:#126b5a;border-color:#126b5a}select{max-width:100%}#stage{position:relative;margin:auto;background:#f7f8f5;overflow:hidden;box-shadow:0 3px 18px #142b3217;border-radius:12px}#stage img{display:block;width:100%;height:100%}#stage button{position:absolute;min-height:0;background:transparent;border:none;border-radius:7px;padding:0}#stage button:hover,#stage button:focus-visible,.show button{background:#09655413!important;box-shadow:inset 0 0 0 2px #126b5a!important}*:focus-visible{outline:3px solid #b85004;outline-offset:2px}footer{color:#405349;line-height:1.5;margin:14px auto;max-width:790px;font-size:14px;text-align:center}#extra{justify-content:center;margin-top:14px}label{padding:8px}input{width:18px;height:18px;vertical-align:middle;accent-color:#126b5a}#status{font-weight:bold}#bar{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:14px}summary{cursor:pointer;padding:12px}details{max-width:700px;margin:auto;line-height:1.55}details p{margin:0;padding:12px;background:#fff;border-radius:8px}
+@media(max-width:650px){main{padding:6px}header{justify-content:center}strong{display:none}select,button{font-size:14px}#bar{gap:3px}label{padding:4px}#stage{border-radius:0}}
+</style>
+<main><header><strong>Scheme<span>Saathi</span> &nbsp;·&nbsp; Design walkthrough</strong>
+<nav aria-label="Screen size"><button id="phone">Mobile</button><button id="desktop">Desktop</button><button id="home">Start over</button></nav></header>
+<div id="bar"><label for="screen">Screen</label><select id="screen"></select><label><input type="checkbox" id="hints"> Show links</label></div>
+<div id="stage" role="group" tabindex="-1" aria-label="Design preview"></div>
+<div id="extra" class="row"></div><footer><span role="status" id="status"></span><br>Static examples only. Select a highlighted action or choose a screen above. Fields and account actions are illustrative. All cards open the same sample detail layout.</footer>
+<details><summary>Read screen text</summary><p id="content"></p></details></main>
+<script>
+const frames=__FRAMES__;
+const $=s=>document.getElementById(s);
+let mob=true,num=1;
+function go(dest,focus=true){
+ num=dest;
+ const f=frames[num-1+(mob?13:0)],stage=$('stage');
+ $('screen').value=String(num); $('status').textContent=f.name;
+ $('phone').setAttribute('aria-pressed',String(mob));$('desktop').setAttribute('aria-pressed',String(!mob));
+ const preview=document.createElement('img');preview.alt=f.name+' design. Screen text follows below.';preview.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(f.svg);
+ stage.replaceChildren(preview);stage.style.width='min(100%, '+f.w+'px)';stage.style.aspectRatio=f.w+'/'+f.h;
+ $('content').textContent=f.copy;
+ for(const [target,label,x,y,w,h] of f.links){
+  const b=document.createElement('button');b.title=label;b.setAttribute('aria-label',label);
+  Object.assign(b.style,{left:x/f.w*100+'%',top:y/f.h*100+'%',width:w/f.w*100+'%',height:h/f.h*100+'%'});
+  b.onclick=()=>go(target);stage.append(b);
+ }
+ $('extra').replaceChildren();
+ if(num===6){for(const [label,n]of [['Show matches',7],['Show empty list',10],['Show connection error',11]]){const b=document.createElement('button');b.textContent=label;b.onclick=()=>go(n);$('extra').append(b)}}
+ if(focus){stage.focus({preventScroll:true});window.scrollTo(0,0)}
+}
+frames.slice(0,13).forEach(f=>$('screen').add(new Option(f.name.replace(' — Desktop',''),f.num)));
+$('screen').onchange=e=>go(+e.target.value);$('phone').onclick=()=>{mob=true;go(num)};$('desktop').onclick=()=>{mob=false;go(num)};
+$('hints').onchange=e=>$('stage').classList.toggle('show',e.target.checked);$('home').onclick=()=>go(1);go(1,false);
+</script></html>
